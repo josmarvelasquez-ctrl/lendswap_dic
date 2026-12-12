@@ -6,9 +6,9 @@ Correos HTML, banners y SMS de cobranza para LendSwap México (diciembre 2026).
 
 ```
 banners/                 GIF animados (los HTML los cargan solos desde aquí)
-correos/navidad/         Correo navideño general
+correos/navidad/         Correo navideño (mora) y correo genérico de fiestas
 correos/quincena/        9 correos de quincena: 3 tonos x 3 tramos de mora
-sms/                     SMS y asuntos de correo de quincena (xlsx)
+sms/                     SMS de quincena, SMS genérico navideño y triggers por tipificación (xlsx)
 ```
 
 ## Cómo cargan los banners
@@ -46,3 +46,7 @@ Cercano y mexicano: Navidad, posadas, quincena, aguinaldo y ponerse al día. Sin
 ## Variables
 
 `@nombre`, `@saldo_de_deuda`, `@fecha_vencimiento`, `@dias_de_mora`, `@info_7` (contrato), `@info_8` (50%), `@info_9` (vigencia de la oferta), `@info_10` (40%).
+
+## Correo genérico de fiestas
+
+`correos/navidad/lendswap_navidad_generico.html` sirve para cualquier tramo de mora: posadas, compras, quincena y aguinaldo para ponerse al día y volver a pedir crédito. El SMS y los triggers (no contesta, rechazado, compromiso de pago) están en `sms/sms_navidad_y_triggers.xlsx`.
