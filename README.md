@@ -21,7 +21,7 @@ https://raw.githubusercontent.com/josmarvelasquez-ctrl/lendswap_dic/a0e5a18607c4
 
 Carga desde ya, no depende de ningún merge y no hay que reemplazar nada antes de enviar. Si cambias un GIF, súbelo y cambia en los HTML el código del commit por el nuevo (o por `main` cuando la carpeta `banners/` ya esté en main). El repo tiene que seguir siendo público para que las imágenes se vean.
 
-El banner va a mitad del cuerpo (después del saludo y el primer párrafo, antes del monto) y lleva link a métodos de pago.
+El banner va arriba, como cabecera del correo, y lleva link a métodos de pago.
 
 ## Correos de quincena
 
