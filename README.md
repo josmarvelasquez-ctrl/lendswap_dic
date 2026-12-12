@@ -16,7 +16,7 @@ sms/                     SMS y asuntos de correo de quincena (xlsx)
 Cada HTML apunta a su GIF con una URL pública fija a un commit de este repo, por ejemplo:
 
 ```
-https://raw.githubusercontent.com/josmarvelasquez-ctrl/lendswap_dic/a0e5a18607c42fad860e3b64d00ca4f287d0be51/banners/banner_quincena_tonoA.gif
+https://raw.githubusercontent.com/josmarvelasquez-ctrl/lendswap_dic/b356ec3670500372c280fb70e9209fcf00bfbee2/banners/banner_quincena_tonoA.gif
 ```
 
 Carga desde ya, no depende de ningún merge y no hay que reemplazar nada antes de enviar. Si cambias un GIF, súbelo y cambia en los HTML el código del commit por el nuevo (o por `main` cuando la carpeta `banners/` ya esté en main). El repo tiene que seguir siendo público para que las imágenes se vean.
