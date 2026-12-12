@@ -13,13 +13,13 @@ sms/                     SMS y asuntos de correo de quincena (xlsx)
 
 ## Cómo cargan los banners
 
-Cada HTML apunta a su GIF con una URL pública de este repo, por ejemplo:
+Cada HTML apunta a su GIF con una URL pública fija a un commit de este repo, por ejemplo:
 
 ```
-https://raw.githubusercontent.com/josmarvelasquez-ctrl/lendswap_dic/main/banners/banner_quincena_tonoA.gif
+https://raw.githubusercontent.com/josmarvelasquez-ctrl/lendswap_dic/a0e5a18607c42fad860e3b64d00ca4f287d0be51/banners/banner_quincena_tonoA.gif
 ```
 
-No hay que reemplazar nada antes de enviar. Si cambias un GIF, súbelo con el mismo nombre a `banners/` en `main` y todos los correos lo toman. El repo tiene que seguir siendo público para que las imágenes se vean.
+Carga desde ya, no depende de ningún merge y no hay que reemplazar nada antes de enviar. Si cambias un GIF, súbelo y cambia en los HTML el código del commit por el nuevo (o por `main` cuando la carpeta `banners/` ya esté en main). El repo tiene que seguir siendo público para que las imágenes se vean.
 
 El banner va a mitad del cuerpo (después del saludo y el primer párrafo, antes del monto) y lleva link a métodos de pago.
 
